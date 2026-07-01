@@ -20,6 +20,7 @@ function Counter() {
 
   function reset() {
     setCount(0);
+    setWarning(true);
   }
 
   return (
